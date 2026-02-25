@@ -19,6 +19,13 @@ Interactive React visualization for CUTLASS SM90 epilogues.
 3. Build production bundle:
    - `npm run build`
 
+## Deploy to GitHub Pages
+
+1. Push to `main` (or run the `Deploy to GitHub Pages` workflow manually).
+2. In GitHub: `Settings` -> `Pages` -> `Source`, choose `GitHub Actions`.
+3. After the workflow succeeds, the app is published at:
+   - `https://<your-user>.github.io/sm90_epilogue_builder_viz/`
+
 ## App structure
 
 - `src/data.js`: SM90 operation catalog, presets, lifecycle, colors
